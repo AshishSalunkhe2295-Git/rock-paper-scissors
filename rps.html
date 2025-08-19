@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="rps.css" />
+  </head>
+  <body>
+    <h1>Rock Paper Scissors</h1>
+
+    <div class="choices">
+      <div class="choice" id="Rock"><img   src="images/rock.png" alt="Rock Symbol" /></div>
+
+      <div class="choice" id="Paper">
+        <img  src="images/paper.png" alt="Paper Symbol" />
+      </div>
+
+      <div class="choice" id="Scissors">
+        <img  src="images/scissors.png" alt="Scissors Symbol" />
+      </div>
+      
+    </div>
+
+    <div class="scoreCard">
+      <div>
+        <p class="score" id="user_score">0</p>
+        <p>You</p>
+      </div>
+      <div>
+        <p class="score" id="computer_score">0</p>
+        <p>Computer</p>
+      </div>
+    </div>
+
+    <div class="selection">
+      <p>User : <span id="user"></span> <br> Computer : <span id="computer"></span>  </p>
+
+    </div>
+
+    <script src="rps.js"></script>
+  </body>
+</html>
